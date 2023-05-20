@@ -1,10 +1,1 @@
-
-***
-
-***
-
-***
-
-***
-
-***
+Do dogs lick us because they know we have bones inside us?
